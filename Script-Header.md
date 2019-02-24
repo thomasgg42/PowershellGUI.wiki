@@ -31,7 +31,6 @@ Write-Output "$($adminuser) is the username belonging to our IT-administrator. H
 seems to be $($adminpassword), which is not very secure... Our administrator's
 computer name is $($computerName) and the computer has lasted for $($ageYears)
 years now. Our computer administrator's favourite joke: $($joke)"
-
-Writ-output "Something's wrong here..."
 ```
-## The Result ##
+## The result ##
+[[images/PSGui2.png]][[images/PSGui3.png]]
