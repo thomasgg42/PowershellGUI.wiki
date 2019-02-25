@@ -5,5 +5,6 @@ The executable requires the _config.ini_ file present in the same directory leve
 The executable requires the directory "_Scripts_" in the same directory level by default. This can be changed by editing the config file. The _Scripts_ directory shall contain one or more directories with the purpose of separating powershell scripts by category. 
 
 ## An example ##
+[[images/Folder structure.png]]
 
 
