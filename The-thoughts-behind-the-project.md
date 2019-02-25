@@ -1,1 +1,2 @@
+### The original purpose ####
 The project was originally created to assist users at IT operations and technical support with little or no script experience. Many tasks in an IT environment requires, or are simplified by powershell scripts, and not everyone are comfortable using these. By adding a graphical user interface, one reduces the fear of executing scripts which may increase the effectiveness of the team.
