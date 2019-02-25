@@ -1,4 +1,4 @@
-## Config flie ##
+## Config file ##
 The executable requires the _config.ini_ file present in the same directory level. This file will be generated if it is not already present. The _config.ini_ file defines the relative path to the directory containing the powershell scripts as well as the directory name. The config file's purpose is thought to define global constants which the powershell scripts rely on. One would then need a powershell function which gets the contents and transform this into global constants.
 
 ## Folder structure ##
