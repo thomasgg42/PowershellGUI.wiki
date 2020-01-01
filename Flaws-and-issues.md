@@ -5,4 +5,4 @@ A list of currently known flaws and issues.
 * Multiline input fields pushes the execute button and output fields further down.
 
 ### Issues ####
-* Badly formated powershell scripts can lead to application crash (unhandled exception).
+* Badly formated powershell script headers can lead to application crash (unhandled exception).
