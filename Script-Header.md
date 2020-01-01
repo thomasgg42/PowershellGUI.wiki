@@ -49,4 +49,4 @@ try {
 }
 ```
 ## The result ##
-[[images/PSGui2.png]][[images/PSGui3.png]]
+[[images/img1.png]][[images/img2.png]]
