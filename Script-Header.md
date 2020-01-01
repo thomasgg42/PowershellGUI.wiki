@@ -7,7 +7,6 @@ The script header is required by the application to read and generate command-li
 ## An example ##
 ```powershell
 <#
-<#
 Description          = "Demonstration of PsGui"
 [username]User       = "The user ID"
 [password]Password   = "The password."
@@ -19,12 +18,12 @@ Description          = "Demonstration of PsGui"
 #>
 param(
      $user,
-	 $password,
-	 $admin,
-	 $pc,
-	 $mac,
-	 $computerName,
-	 $bio
+     $password,
+     $admin,
+     $pc,
+     $mac,
+     $computerName,
+     $bio
 )
 
 $isAdministrator = "is not"
